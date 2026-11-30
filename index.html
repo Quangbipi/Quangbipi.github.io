@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StoryHub — Mobile Games</title>
+  <meta name="description" content="StoryHub is an independent mobile game studio. Makers of Combo Block: Infinite Grid.">
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #1d2233;
+      --muted: #5b6275;
+      --accent: #ff7a1a;
+      --border: #e3e6ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #ff9a3c, #ff5f6d);
+      color: #fff;
+      text-align: center;
+      padding: 64px 20px 56px;
+    }
+    header h1 { margin: 0; font-size: 2.4rem; letter-spacing: .5px; }
+    header p { margin: 8px 0 0; opacity: .92; font-size: 1.1rem; }
+    nav { text-align: center; padding: 14px 0; background: var(--card); border-bottom: 1px solid var(--border); }
+    nav a { color: var(--text); text-decoration: none; margin: 0 14px; font-weight: 600; }
+    nav a:hover { color: var(--accent); }
+    main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+    section { margin-bottom: 40px; }
+    h2 { font-size: 1.5rem; margin: 0 0 16px; }
+    h3 { font-size: 1.1rem; margin: 20px 0 6px; }
+    .game {
+      display: flex; gap: 20px; align-items: center;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 16px; padding: 20px;
+    }
+    .game-icon {
+      flex: 0 0 96px; height: 96px; border-radius: 22px;
+      background: linear-gradient(135deg, #4facfe, #7b61ff);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 14px;
+    }
+    .game-icon span { background: rgba(255,255,255,.85); border-radius: 4px; }
+    .game-icon span:nth-child(2n) { background: rgba(255,255,255,.35); }
+    .game h3 { margin: 0 0 4px; }
+    .game p { margin: 0 0 10px; color: var(--muted); }
+    .btn {
+      display: inline-block; background: var(--accent); color: #fff;
+      padding: 8px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: .95rem;
+    }
+    .btn:hover { opacity: .9; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; }
+    .card p, .card li { color: var(--muted); }
+    .card ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 24px 20px 40px; }
+    @media (max-width: 560px) {
+      .game { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StoryHub</h1>
+    <p>Small studio. Simple, relaxing puzzle games.</p>
+  </header>
+
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="games">
+      <h2>Our Games</h2>
+      <div class="game">
+        <div class="game-icon" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+        <div>
+          <h3>Combo Block: Infinite Grid</h3>
+          <p>Drag blocks onto the grid, clear lines and chain combos for big scores.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.bipibupu.ComboBlockInfiniteGrid" target="_blank" rel="noopener">Get it on Google Play</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <div class="card">
+        <p><em>Last updated: December 1, 2026</em></p>
+        <p>This policy applies to all games published by StoryHub ("we", "us").</p>
+
+        <h3>Information we collect</h3>
+        <p>We do not ask for your name, email or other personal details in our games. Our games use third-party services that may automatically collect:</p>
+        <ul>
+          <li>Device information (model, operating system, language, country)</li>
+          <li>Advertising identifiers (such as Google Advertising ID or Apple IDFA)</li>
+          <li>Gameplay and usage data (sessions, levels played, crashes)</li>
+        </ul>
+
+        <h3>Third-party services</h3>
+        <ul>
+          <li><a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin</a> (advertising)</li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Firebase</a> (analytics and notifications)</li>
+        </ul>
+        <p>These partners may use the data above to show ads, measure ad performance and improve the game, according to their own privacy policies.</p>
+
+        <h3>Your choices</h3>
+        <p>You can reset your advertising ID or opt out of personalized ads in your device settings. Where required by law (for example in the EU/UK), we ask for your consent before personalized ads are shown.</p>
+
+        <h3>Children</h3>
+        <p>Our games are not directed at children under 13, and we do not knowingly collect personal information from them.</p>
+
+        <h3>Contact</h3>
+        <p>If you have questions about this policy, email us at the address in the Contact section below.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Support and business inquiries: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 StoryHub. All rights reserved.
+  </footer>
+</body>
+</html>
